@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "tag": "io.github.nukebrowser-v0.3.6",
+  "bundleIdentifier": "io.github.nukebrowser",
+  "semver": "0.3.6",
+  "version": "0.3.6",
+  "buildVersion": "1107",
+  "prerelease": false,
+  "date": "2026-11-30T05:22:05Z",
+  "localizedDescription": "Version 0.3.6",
+  "downloadURL": "https://github.com/xuniv/alt/releases/download/io.github.nukebrowser-v0.3.6/NukeBrowser-0.3.6.ipa",
+  "size": 89877542,
+  "sha256": "7050dd499627be6556376f98ef931fec17bbf4b5f7e9ef43cb92c438a5959c13",
+  "minOSVersion": "18.0",
+  "releaseId": 462947408,
+  "assetId": 811260311,
+  "assetDigest": "sha256:7050dd499627be6556376f98ef931fec17bbf4b5f7e9ef43cb92c438a5959c13",
+  "name": "NukeBrowser",
+  "privacy": {
+    "NSFaceIDUsageDescription": "NukeBrowser uses Face ID to unlock the app.",
+    "NSLocalNetworkUsageDescription": "NukeBrowser connects to WebDAV servers on your local network.",
+    "NSPhotoLibraryAddUsageDescription": "NukeBrowser saves images you choose to your photo library."
+  },
+  "entitlements": [],
+  "appJsonAssetId": 811260453
+}
