@@ -18,6 +18,17 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "0.3.7",
+          "buildVersion": "1109",
+          "marketingVersion": "0.3.7",
+          "date": "2026-12-01T13:20:16Z",
+          "localizedDescription": "Version 0.3.7",
+          "downloadURL": "https://github.com/xuniv/alt/releases/download/io.github.nukebrowser-v0.3.7/NukeBrowser-0.3.7.ipa",
+          "size": 89905418,
+          "sha256": "9a48aee64882e29b9bbb2b6a5db7a8b734a07aa1de8ceadd4cac259d14a9d2b6",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.6",
           "buildVersion": "1107",
           "marketingVersion": "0.3.6",
@@ -115,17 +126,6 @@
           "size": 89084008,
           "sha256": "52110b0e5e36fff10fdc85dc1798a5ecf5e98c106487aba1370ab5a113e8f846",
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.18",
-          "buildVersion": "1087",
-          "marketingVersion": "0.2.18",
-          "date": "2026-11-17T11:59:31Z",
-          "localizedDescription": "Version 0.2.18",
-          "downloadURL": "https://github.com/xuniv/alt/releases/download/io.github.nukebrowser-v0.2.18/NukeBrowser-0.2.18.ipa",
-          "size": 88778565,
-          "sha256": "573b69eed4e7d444b3bdb2aa259439163a1f29cee47925d9f714452942f4cdb7",
-          "minOSVersion": "18.0"
         }
       ],
       "appPermissions": {
@@ -136,11 +136,11 @@
           "NSPhotoLibraryAddUsageDescription": "NukeBrowser saves images you choose to your photo library."
         }
       },
-      "version": "0.3.6",
-      "versionDate": "2026-11-30T05:22:05Z",
-      "versionDescription": "Version 0.3.6",
-      "downloadURL": "https://github.com/xuniv/alt/releases/download/io.github.nukebrowser-v0.3.6/NukeBrowser-0.3.6.ipa",
-      "size": 89877542
+      "version": "0.3.7",
+      "versionDate": "2026-12-01T13:20:16Z",
+      "versionDescription": "Version 0.3.7",
+      "downloadURL": "https://github.com/xuniv/alt/releases/download/io.github.nukebrowser-v0.3.7/NukeBrowser-0.3.7.ipa",
+      "size": 89905418
     },
     {
       "name": "Feather",
