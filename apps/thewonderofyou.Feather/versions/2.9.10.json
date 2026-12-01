@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "tag": "thewonderofyou.Feather-v2.9.10",
+  "bundleIdentifier": "thewonderofyou.Feather",
+  "semver": "2.9.10",
+  "version": "2.9.10",
+  "buildVersion": "2.9.10",
+  "prerelease": false,
+  "date": "2026-12-01T12:27:41Z",
+  "localizedDescription": "Feather fork 2.9.0-10. Adds library installation switching, installed app tools, automatic signed updates, and English and Korean UI improvements.",
+  "downloadURL": "https://github.com/xuniv/alt/releases/download/thewonderofyou.Feather-v2.9.10/Feather-2.9.10.ipa",
+  "size": 13831424,
+  "sha256": "601b48506dcec0c44942222e45442abab1b0bb88fd9bd8097d309bcbb75a56b4",
+  "minOSVersion": "16.0",
+  "releaseId": 464739821,
+  "assetId": 817329119,
+  "assetDigest": "sha256:601b48506dcec0c44942222e45442abab1b0bb88fd9bd8097d309bcbb75a56b4",
+  "name": "Feather",
+  "privacy": {},
+  "entitlements": []
+}
