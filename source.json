@@ -262,6 +262,17 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "4.6.0",
+          "buildVersion": "1",
+          "marketingVersion": "4.6.0",
+          "date": "2026-12-19T06:02:09Z",
+          "localizedDescription": "On-device Apple authentication and Store downloads, with local IPA import. English source package.",
+          "downloadURL": "https://github.com/xuniv/alt/releases/download/wiki.qaq.Asspp-v4.6.0/Asspp-4.6.0.ipa",
+          "size": 91678640,
+          "sha256": "61c37f6a7491b6f04cb428e90c2e6d0eead980e5beb9085adaed77fb9d4f75d9",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "4.5.1",
           "buildVersion": "1",
           "marketingVersion": "4.5.1",
@@ -345,11 +356,11 @@
           "NSLocalNetworkUsageDescription": "Asspp requires this permission to communicate with install service on your device."
         }
       },
-      "version": "4.5.1",
-      "versionDate": "2026-12-01T12:11:35Z",
+      "version": "4.6.0",
+      "versionDate": "2026-12-19T06:02:09Z",
       "versionDescription": "On-device Apple authentication and Store downloads, with local IPA import. English source package.",
-      "downloadURL": "https://github.com/xuniv/alt/releases/download/wiki.qaq.Asspp-v4.5.1/Asspp-4.5.1.ipa",
-      "size": 84293796
+      "downloadURL": "https://github.com/xuniv/alt/releases/download/wiki.qaq.Asspp-v4.6.0/Asspp-4.6.0.ipa",
+      "size": 91678640
     }
   ]
 }
