@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "tag": "wiki.qaq.Asspp-v4.7.0",
+  "bundleIdentifier": "wiki.qaq.Asspp",
+  "semver": "4.7.0",
+  "version": "4.7.0",
+  "buildVersion": "1",
+  "prerelease": false,
+  "date": "2026-12-19T06:53:39Z",
+  "localizedDescription": "On-device Apple authentication and Store downloads, with local IPA import. English source package.",
+  "downloadURL": "https://github.com/xuniv/alt/releases/download/wiki.qaq.Asspp-v4.7.0/Asspp-4.7.0.ipa",
+  "size": 91749319,
+  "sha256": "3fa679ff12014e13d41b352c61707500892cc16e313cf0d4b5d347304248dc61",
+  "minOSVersion": "17.0",
+  "releaseId": 488854228,
+  "assetId": 904803753,
+  "assetDigest": "sha256:3fa679ff12014e13d41b352c61707500892cc16e313cf0d4b5d347304248dc61",
+  "name": "Asspp",
+  "privacy": {
+    "NSLocalNetworkUsageDescription": "Asspp requires this permission to communicate with install service on your device."
+  },
+  "entitlements": []
+}
