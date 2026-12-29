@@ -153,6 +153,17 @@
       "category": "developer",
       "versions": [
         {
+          "version": "2.10.11",
+          "buildVersion": "2.10.11",
+          "marketingVersion": "2.10.11",
+          "date": "2026-12-29T07:43:52Z",
+          "localizedDescription": "Feather fork 2.10.1-11. Install original IPAs with iDevice to preserve App Store purchases, upgrade in place, and check the installed build and purchase record. Includes upstream 2.10.1 and translation updates.",
+          "downloadURL": "https://github.com/xuniv/alt/releases/download/thewonderofyou.Feather-v2.10.11/Feather-2.10.11.ipa",
+          "size": 13922963,
+          "sha256": "67c999519d5de0b748d990aa85381b1aba2c9d9c054d74f277b0ead8438a9949",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.9.10",
           "buildVersion": "2.9.10",
           "marketingVersion": "2.9.10",
@@ -245,11 +256,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "2.9.10",
-      "versionDate": "2026-12-01T12:27:41Z",
-      "versionDescription": "Feather fork 2.9.0-10. Adds library installation switching, installed app tools, automatic signed updates, and English and Korean UI improvements.",
-      "downloadURL": "https://github.com/xuniv/alt/releases/download/thewonderofyou.Feather-v2.9.10/Feather-2.9.10.ipa",
-      "size": 13831424
+      "version": "2.10.11",
+      "versionDate": "2026-12-29T07:43:52Z",
+      "versionDescription": "Feather fork 2.10.1-11. Install original IPAs with iDevice to preserve App Store purchases, upgrade in place, and check the installed build and purchase record. Includes upstream 2.10.1 and translation updates.",
+      "downloadURL": "https://github.com/xuniv/alt/releases/download/thewonderofyou.Feather-v2.10.11/Feather-2.10.11.ipa",
+      "size": 13922963
     },
     {
       "name": "Asspp",
